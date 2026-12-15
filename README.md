@@ -270,7 +270,7 @@ kubectl logs -n dapr-system -l control-plane=operator -f
 
 ### Prerequisites
 
-- Go 1.24.0+
+- Go 1.26.0+
 - Docker 17.03+
 - kubectl 1.11.3+
 - Kind (recommended for local development)
